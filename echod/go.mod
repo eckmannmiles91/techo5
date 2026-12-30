@@ -85,3 +85,5 @@ require (
 )
 
 replace github.com/zserge/microwakeword => ./third_party/microwakeword
+
+replace github.com/emiago/diago => ./third_party/diago
